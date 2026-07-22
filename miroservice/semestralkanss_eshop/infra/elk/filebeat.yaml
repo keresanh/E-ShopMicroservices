@@ -1,0 +1,93 @@
+kind: PersistentVolumeClaim
+apiVersion: v1
+metadata:
+  name: logging-claim
+  namespace: logging
+spec:
+  storageClassName: nfs-client
+  accessModes:
+    - ReadWriteMany
+  resources:
+    requests:
+      storage: 10Gi
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: filebeat
+  namespace: logging
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: filebeat-config
+  namespace: logging
+data:
+  filebeat.yml: |-
+    filebeat.inputs:
+      - type: filestream
+        id: fs-logs
+        enabled: true
+        paths:
+          - /usr/share/filebeat/data/*.log
+    processors:
+      - dissect:
+          tokenizer: "/%{key1}/%{key2}/%{key3}/%{key4}/%{file}"
+          field: "log.file.path"
+          target_prefix: ""
+      - dissect:
+          tokenizer: "%{service.name}_%{key5}-%{service.pod}.log"
+          field: "file"
+          target_prefix: ""
+      - drop_fields:
+          when:
+            has_fields: ['key1','key2','key3','key4','key5']
+          fields: ['key1','key2','key3','key4','key5']
+    output.logstash:
+      hosts: ["${LOGSTASH_HOST}"]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: filebeat-fs
+  namespace: logging
+  labels:
+    app: filebeat
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: filebeat
+  template:
+    metadata:
+      labels:
+        app: filebeat
+    spec:
+      serviceAccountName: filebeat
+      containers:
+        - name: filebeat
+          image: docker.elastic.co/beats/filebeat:7.15.0
+          imagePullPolicy: IfNotPresent
+          args: [
+            "-c", "/etc/filebeat/filebeat.yml",
+            "-e",
+          ]
+          securityContext:
+            privileged: true
+            allowPrivilegeEscalation: true
+          env:
+            - name: LOGSTASH_HOST
+              value: "logstash-service.logging.svc.cluster.local:5044"
+          volumeMounts:
+            - name: config-volume
+              mountPath: /etc/filebeat/filebeat.yml
+              subPath: filebeat.yml
+            - name: data-volume
+              mountPath: /usr/share/filebeat/data
+      volumes:
+        - name: config-volume
+          configMap:
+            name: filebeat-config
+        - name: data-volume
+          persistentVolumeClaim:
+            claimName: logging-claim

@@ -1,0 +1,10 @@
+hazelcast:
+  network:
+    join:
+      multicast:
+        enabled: true
+  map:
+    products:
+      time-to-live-seconds: 300
+    categories:
+      time-to-live-seconds: 300

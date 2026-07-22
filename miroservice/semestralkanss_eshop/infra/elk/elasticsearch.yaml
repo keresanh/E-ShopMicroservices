@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: elasticsearch-logging
+  namespace: logging
+  labels:
+    k8s-app: elasticsearch-logging
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      k8s-app: elasticsearch-logging
+  template:
+    metadata:
+      labels:
+        k8s-app: elasticsearch-logging
+    spec:
+      containers:
+        - name: elasticsearch-logging
+          image: docker.elastic.co/elasticsearch/elasticsearch:7.17.23
+          ports:
+            - containerPort: 9200
+              name: db
+          env:
+            - name: discovery.type
+              value: single-node
+            - name: xpack.security.enabled
+              value: "false"
+            - name: ES_JAVA_OPTS
+              value: "-Xms256m -Xmx256m"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: elasticsearch-logging
+  namespace: logging
+  labels:
+    k8s-app: elasticsearch-logging
+spec:
+  type: ClusterIP
+  ports:
+    - port: 9200
+      protocol: TCP
+      targetPort: db
+  selector:
+    k8s-app: elasticsearch-logging

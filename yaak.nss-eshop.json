@@ -1,0 +1,2240 @@
+{
+  "yaakVersion": "2026.4.0",
+  "yaakSchema": 4,
+  "timestamp": "2026-06-19T07:00:27.123180500",
+  "resources": {
+    "workspaces": [
+      {
+        "model": "workspace",
+        "id": "wk_nVC6irmP2y",
+        "createdAt": "2026-06-16T13:18:42.757624",
+        "updatedAt": "2026-06-16T13:18:42.757625",
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "NSS eshop",
+        "encryptionKeyChallenge": null,
+        "settingValidateCertificates": true,
+        "settingFollowRedirects": true,
+        "settingRequestTimeout": 0,
+        "settingDnsOverrides": [],
+        "settingSendCookies": true,
+        "settingStoreCookies": true
+      }
+    ],
+    "environments": [],
+    "folders": [
+      {
+        "model": "folder",
+        "id": "fl_jjo2RhHTBG",
+        "createdAt": "2026-06-16T16:03:14.061894",
+        "updatedAt": "2026-06-16T16:03:14.061895",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "payment",
+        "sortPriority": -1781625794060.0,
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "folder",
+        "id": "fl_H5kS4HmJZ5",
+        "createdAt": "2026-06-16T16:03:07.692666",
+        "updatedAt": "2026-06-16T16:03:07.692667",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "wishlist",
+        "sortPriority": -1781625787691.0,
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "folder",
+        "id": "fl_H9q9jQoE3v",
+        "createdAt": "2026-06-16T16:02:46.121772",
+        "updatedAt": "2026-06-16T16:02:46.121772",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "order",
+        "sortPriority": -1781625766120.0,
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "folder",
+        "id": "fl_2Ko586k5sb",
+        "createdAt": "2026-06-16T15:49:18.239630",
+        "updatedAt": "2026-06-16T15:49:26.754329",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "bag",
+        "sortPriority": 1000.0,
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "folder",
+        "id": "fl_RVVi72dUeU",
+        "createdAt": "2026-06-16T15:37:38.782307",
+        "updatedAt": "2026-06-16T15:37:38.782307",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_e5FuD6ADJd",
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "stock",
+        "sortPriority": -1781624258780.0,
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "folder",
+        "id": "fl_WCfhNqygTc",
+        "createdAt": "2026-06-16T15:31:12.978851",
+        "updatedAt": "2026-06-16T15:31:12.978851",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_e5FuD6ADJd",
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "price",
+        "sortPriority": -1781623872977.0,
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "folder",
+        "id": "fl_KAgW7WxQr2",
+        "createdAt": "2026-06-16T14:58:25.361425",
+        "updatedAt": "2026-06-16T15:49:26.757366",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "category",
+        "sortPriority": 2000.0,
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "folder",
+        "id": "fl_e5FuD6ADJd",
+        "createdAt": "2026-06-16T14:58:02.700383",
+        "updatedAt": "2026-06-16T15:49:26.759355",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "product",
+        "sortPriority": 3000.0,
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "folder",
+        "id": "fl_H56h3fkcdF",
+        "createdAt": "2026-06-16T14:57:35.886753",
+        "updatedAt": "2026-06-16T15:49:26.760623",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "user",
+        "sortPriority": 4000.0,
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      }
+    ],
+    "httpRequests": [
+      {
+        "model": "http_request",
+        "id": "rq_p9SzP4hbkt",
+        "createdAt": "2026-06-18T22:00:37.547076800",
+        "updatedAt": "2026-06-18T22:04:10.629943800",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_e5FuD6ADJd",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "DELETE",
+        "name": "Delete product",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/api/products/54",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_pnbLqsqLiG",
+        "createdAt": "2026-06-18T21:41:50.487853600",
+        "updatedAt": "2026-06-18T21:43:59.925723800",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_jjo2RhHTBG",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{\n  \"orderId\": 502,\n  \"paymentMethod\": \"CARD\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "B5AdbKNbTI"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "YuGMTuUXYY"
+          },
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "2qYS2MYHVF"
+          }
+        ],
+        "method": "POST",
+        "name": "Create duplicate payment",
+        "sortPriority": 3000.0,
+        "url": "http://localhost:8080/api/payments",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_KkyZHUtBci",
+        "createdAt": "2026-06-18T21:30:32.170640900",
+        "updatedAt": "2026-06-18T21:40:39.235039",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_jjo2RhHTBG",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": ""
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "vcJ0FN9WbD"
+          },
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "CKpICI8H9a"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "WeETc7Yhrt"
+          }
+        ],
+        "method": "GET",
+        "name": "Get payment by orderId",
+        "sortPriority": 3000.0,
+        "url": "http://localhost:8080/api/payments/order/502",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_ryRk7qWBGY",
+        "createdAt": "2026-06-18T21:01:59.953906",
+        "updatedAt": "2026-06-18T21:18:53.697591",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_jjo2RhHTBG",
+        "authentication": {
+          "disabled": true
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"orderId\": 502,\n  \"paymentMethod\": \"CARD\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "Y3aCvdsBum"
+          },
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "AQGPgsyY3G"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "hfjr7jYBXb"
+          }
+        ],
+        "method": "POST",
+        "name": "Create payment (CARD)",
+        "sortPriority": 3000.0,
+        "url": "http://localhost:8080/api/payments",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_xTkQdh7Z8Y",
+        "createdAt": "2026-06-18T09:44:27.016383500",
+        "updatedAt": "2026-06-18T10:02:52.252915600",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H5kS4HmJZ5",
+        "authentication": {
+          "password": "12345",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "DELETE",
+        "name": "clear wishlist",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8083/user-service/rest/users/current/wishlist",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_xCuNaiiK7n",
+        "createdAt": "2026-06-18T09:35:48.693204500",
+        "updatedAt": "2026-06-18T09:36:11.797099",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H5kS4HmJZ5",
+        "authentication": {
+          "password": "12345",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "DELETE",
+        "name": "remove product from wishlist",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8083/user-service/rest/users/current/wishlist/1",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_WyQEsis2ZR",
+        "createdAt": "2026-06-18T09:31:56.940396500",
+        "updatedAt": "2026-06-18T10:01:45.584274400",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H5kS4HmJZ5",
+        "authentication": {
+          "password": "12345",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "POST",
+        "name": "add product to wishlist",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8083/user-service/rest/users/current/wishlist/2",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_bexi2VXQrM",
+        "createdAt": "2026-06-18T09:27:22.870249",
+        "updatedAt": "2026-06-18T09:29:33.644269900",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H5kS4HmJZ5",
+        "authentication": {
+          "password": "12345",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "get wishlist",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8083/user-service/rest/users/current/wishlist",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_rJzGqmabwz",
+        "createdAt": "2026-06-16T22:24:11.817141",
+        "updatedAt": "2026-06-16T22:24:54.287702",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H9q9jQoE3v",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "checking stock of the product after confirming the order",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/api/products/1/stock",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_9zYi4m3KMB",
+        "createdAt": "2026-06-16T22:22:40.299598",
+        "updatedAt": "2026-06-18T20:59:32.014742800",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H9q9jQoE3v",
+        "authentication": {
+          "password": "12345",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "AJxVxDxEsF"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "NwIVZ9db0q"
+          }
+        ],
+        "method": "POST",
+        "name": "confirm order",
+        "sortPriority": 3000.0,
+        "url": "http://localhost:8080/api/orders/502/confirmation",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_CEqmqJiJrn",
+        "createdAt": "2026-06-16T21:49:49.274564",
+        "updatedAt": "2026-06-18T20:59:05.869381300",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H9q9jQoE3v",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "AJxVxDxEsF"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "NwIVZ9db0q"
+          }
+        ],
+        "method": "GET",
+        "name": "get order",
+        "sortPriority": 2000.0,
+        "url": "http://localhost:8080/api/orders/502",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_LThFHnJLMd",
+        "createdAt": "2026-06-16T20:58:41.199607",
+        "updatedAt": "2026-06-16T20:58:55.300010",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_2Ko586k5sb",
+        "authentication": {},
+        "authenticationType": "none",
+        "body": {
+          "text": "{\n  \"productId\": 1,\n  \"amount\": 2\n}"
+        },
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "nurG6yVfcj"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "nWSNrY56af"
+          }
+        ],
+        "method": "POST",
+        "name": "Add product to bag Copy",
+        "sortPriority": 0.001,
+        "url": "http://localhost:8080/api/bag/items",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "productId",
+            "value": "1",
+            "id": "2UmC3sTqN9"
+          },
+          {
+            "enabled": true,
+            "name": "amount",
+            "value": "1",
+            "id": "PxuZNFhMw8"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "fSCjRd7xYj"
+          }
+        ],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_tPNyshzsTF",
+        "createdAt": "2026-06-16T19:58:10.640825",
+        "updatedAt": "2026-06-18T10:13:34.450524",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H9q9jQoE3v",
+        "authentication": {
+          "password": "12345",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "AJxVxDxEsF"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "NwIVZ9db0q"
+          }
+        ],
+        "method": "POST",
+        "name": "Creating order",
+        "sortPriority": 1000.0,
+        "url": "http://localhost:8080/api/orders",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_vj4ww5oxTA",
+        "createdAt": "2026-06-16T16:00:33.663823",
+        "updatedAt": "2026-06-16T16:02:56.735265",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_2Ko586k5sb",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "dFKxbXNu9s"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "ddJCf8aAWR"
+          }
+        ],
+        "method": "GET",
+        "name": "Get bag after updating",
+        "sortPriority": 0.001,
+        "url": "http://localhost:8080/api/bag",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_qNDM3cJjbk",
+        "createdAt": "2026-06-16T15:57:57.818949",
+        "updatedAt": "2026-06-16T16:00:24.955962",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_2Ko586k5sb",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "7A4AFY93Fy"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "0jPMIgitjX"
+          }
+        ],
+        "method": "PUT",
+        "name": "Edit emount of product in bag",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/api/bag/items/1",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "amount",
+            "value": "5",
+            "id": "IKaDW9t2G6"
+          }
+        ],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_zZtmF5vo2W",
+        "createdAt": "2026-06-16T15:57:24.586695",
+        "updatedAt": "2026-06-16T15:59:55.639648",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_2Ko586k5sb",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "dFKxbXNu9s"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "ddJCf8aAWR"
+          }
+        ],
+        "method": "GET",
+        "name": "gat bag",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/api/bag",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_j7rP4BsMYR",
+        "createdAt": "2026-06-16T15:49:22.318008",
+        "updatedAt": "2026-06-18T11:25:26.893980500",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_2Ko586k5sb",
+        "authentication": {},
+        "authenticationType": "none",
+        "body": {
+          "text": "{\n  \"productId\": 1,\n  \"amount\": 2\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "nurG6yVfcj"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "nWSNrY56af"
+          },
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "kIUW4vVYXf"
+          }
+        ],
+        "method": "POST",
+        "name": "Add product to bag",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/api/bag/items",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "productId",
+            "value": "1",
+            "id": "2UmC3sTqN9"
+          },
+          {
+            "enabled": true,
+            "name": "amount",
+            "value": "2",
+            "id": "PxuZNFhMw8"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "rjZDs2C0fW"
+          }
+        ],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_bq7XbRv9rD",
+        "createdAt": "2026-06-16T15:47:31.219130",
+        "updatedAt": "2026-06-16T15:47:49.491984",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_RVVi72dUeU",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Get product UPDATED stock",
+        "sortPriority": 1000.001,
+        "url": "http://localhost:8080/api/products/1/stock",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_TXcHUYhygy",
+        "createdAt": "2026-06-16T15:41:09.681738",
+        "updatedAt": "2026-06-16T15:48:28.272997",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_RVVi72dUeU",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"quantity\": 15,\n  \"location\": \"Main warehouse\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "UCkzpJQUwB"
+          }
+        ],
+        "method": "PUT",
+        "name": "localhost:8080/api/stock-items/1",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/api/stock-items/1",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_hyaRPuDNRR",
+        "createdAt": "2026-06-16T15:40:44.147972",
+        "updatedAt": "2026-06-16T15:44:22.218250",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_RVVi72dUeU",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Get product stock",
+        "sortPriority": 1000.0,
+        "url": "http://localhost:8080/api/products/1/stock",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_DupLBicbdF",
+        "createdAt": "2026-06-16T15:37:41.430809",
+        "updatedAt": "2026-06-16T15:44:22.220383",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_RVVi72dUeU",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"quantity\": 10,\n  \"location\": \"Main warehouse\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "c3GfdcnEey"
+          }
+        ],
+        "method": "POST",
+        "name": "creating stock for product",
+        "sortPriority": 2000.0,
+        "url": "http://localhost:8080/api/products/1/stock",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_FADqftGfiK",
+        "createdAt": "2026-06-16T15:36:54.380246",
+        "updatedAt": "2026-06-16T15:42:46.251854",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_WCfhNqygTc",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "show product prices",
+        "sortPriority": 2000.0,
+        "url": "http://localhost:8080/api/products/1/prices",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_zYcbW3vRH7",
+        "createdAt": "2026-06-16T15:34:49.358257",
+        "updatedAt": "2026-06-16T15:42:46.249835",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_WCfhNqygTc",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"amount\": 9.99,\n  \"validFrom\": \"2026-06-16T00:00:00\",\n  \"validTo\": \"2026-06-30T23:59:59\",\n  \"sale\": true\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "btDRmEvFCs"
+          }
+        ],
+        "method": "POST",
+        "name": "set price for product",
+        "sortPriority": 1000.0,
+        "url": "http://localhost:8080/api/products/1/prices",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_bDJMxsgmJq",
+        "createdAt": "2026-06-16T15:30:50.586837",
+        "updatedAt": "2026-06-16T15:43:59.968845",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_WCfhNqygTc",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"amount\": 12.99,\n  \"validFrom\": \"2026-06-16T00:00:00\",\n  \"validTo\": null,\n  \"sale\": false\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "skaHMsrH2b"
+          }
+        ],
+        "method": "POST",
+        "name": "Get prices for product with id 1",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/api/products/1/prices",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "name",
+            "value": "test product 2",
+            "id": "MteVKKT5qW"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "82Ym9dsN53"
+          }
+        ],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_RVycJQ9Znm",
+        "createdAt": "2026-06-16T15:30:38.915459",
+        "updatedAt": "2026-06-16T15:42:29.419062",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_KAgW7WxQr2",
+        "authentication": {},
+        "authenticationType": "none",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Get category with id 1",
+        "sortPriority": 0.001,
+        "url": "http://localhost:8080/api/categories/1",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "name",
+            "value": "test product 2",
+            "id": "MteVKKT5qW"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "82Ym9dsN53"
+          }
+        ],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_h9FnjHfpuU",
+        "createdAt": "2026-06-16T15:30:21.739046",
+        "updatedAt": "2026-06-16T15:42:19.204733",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_KAgW7WxQr2",
+        "authentication": {},
+        "authenticationType": "none",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Get all categories",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/api/categories",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "name",
+            "value": "test product 2",
+            "id": "MteVKKT5qW"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "82Ym9dsN53"
+          }
+        ],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_3zWjWvM62t",
+        "createdAt": "2026-06-16T15:29:32.751093",
+        "updatedAt": "2026-06-16T15:45:32.436313",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_e5FuD6ADJd",
+        "authentication": {},
+        "authenticationType": "none",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "search product with name",
+        "sortPriority": 0.002,
+        "url": "http://localhost:8080/api/products/search",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "name",
+            "value": "test product 2",
+            "id": "MteVKKT5qW"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "82Ym9dsN53"
+          }
+        ],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_T9w5gLh76r",
+        "createdAt": "2026-06-16T15:29:13.267524",
+        "updatedAt": "2026-06-16T15:45:39.775206",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_e5FuD6ADJd",
+        "authentication": {},
+        "authenticationType": "none",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "show product with id 1",
+        "sortPriority": 0.001,
+        "url": "http://localhost:8080/api/products/1",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_7jRhk5P44h",
+        "createdAt": "2026-06-16T15:00:32.800602",
+        "updatedAt": "2026-06-16T15:45:48.922764",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_e5FuD6ADJd",
+        "authentication": {},
+        "authenticationType": "none",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "get all products",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8081/product-service/rest/products",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_5YAtt2bsze",
+        "createdAt": "2026-06-16T14:54:11.385340",
+        "updatedAt": "2026-06-16T15:43:01.610916",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_KAgW7WxQr2",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Test Category 2\",\n  \"parentCategoryId\": null\n}"
+        },
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "POST",
+        "name": "Move category under another subcategory",
+        "sortPriority": 1000.0,
+        "url": "http://localhost:8080/api/categories/2/move-under/1",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_PkS24s2ytZ",
+        "createdAt": "2026-06-16T14:54:02.386077",
+        "updatedAt": "2026-06-16T15:43:23.629666",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_KAgW7WxQr2",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Test Category 2\",\n  \"parentCategoryId\": null\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "RWBqR6PaA8"
+          }
+        ],
+        "method": "POST",
+        "name": "Create new category as admin",
+        "sortPriority": 2000.0,
+        "url": "http://localhost:8080/api/categories",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_XKxhJLhaMS",
+        "createdAt": "2026-06-16T14:53:22.421491",
+        "updatedAt": "2026-06-16T15:43:37.203509",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_KAgW7WxQr2",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "POST",
+        "name": "Move product under category",
+        "sortPriority": 3000.0,
+        "url": "http://localhost:8080/api/categories/1/products/1",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_f2dwQ5FhQR",
+        "createdAt": "2026-06-16T14:51:45.152490",
+        "updatedAt": "2026-06-16T15:43:52.174577",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_KAgW7WxQr2",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Test Category\",\n  \"parentCategoryId\": null\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "RWBqR6PaA8"
+          }
+        ],
+        "method": "POST",
+        "name": "create new category as admin",
+        "sortPriority": 4000.0,
+        "url": "http://localhost:8080/api/categories",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_qRkMCRZhVn",
+        "createdAt": "2026-06-16T14:50:20.862558",
+        "updatedAt": "2026-06-16T15:45:23.249392",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_e5FuD6ADJd",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Test Product 2\",\n  \"description\": \"Test product description\",\n  \"imageUrl\": \"test.png\",\n  \"size\": 1,\n  \"type\": \"TEST\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "nKMfK6Y48W"
+          }
+        ],
+        "method": "POST",
+        "name": "Create new product 2",
+        "sortPriority": 1000.0,
+        "url": "http://localhost:8080/api/products",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_adkLFzWY2P",
+        "createdAt": "2026-06-16T14:04:22.088727",
+        "updatedAt": "2026-06-16T15:45:16.758593",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_e5FuD6ADJd",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": "{\n  \"name\": \"Test Product 1\",\n  \"description\": \"Test product description\",\n  \"imageUrl\": \"test.png\",\n  \"size\": 1,\n  \"type\": \"TEST\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "nKMfK6Y48W"
+          }
+        ],
+        "method": "POST",
+        "name": "Create new product",
+        "sortPriority": 2000.0,
+        "url": "http://localhost:8080/api/products",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_2uzr3ZHRLo",
+        "createdAt": "2026-06-16T13:59:48.281572",
+        "updatedAt": "2026-06-16T15:45:02.044117",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H56h3fkcdF",
+        "authentication": {
+          "password": "admin123",
+          "username": "admin"
+        },
+        "authenticationType": "basic",
+        "body": {
+          "text": ""
+        },
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "get current user (admin)",
+        "sortPriority": 1000.0,
+        "url": "http://localhost:8083/user-service/rest/users/current",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_wiMTDc5B2G",
+        "createdAt": "2026-06-16T13:59:06.861947",
+        "updatedAt": "2026-06-16T15:44:30.892258",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H56h3fkcdF",
+        "authentication": {
+          "password": "12345",
+          "username": "customer1"
+        },
+        "authenticationType": "basic",
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "get current user",
+        "sortPriority": 0.0,
+        "url": "http://localhost:8080/api/users/current",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      },
+      {
+        "model": "http_request",
+        "id": "rq_s9mA7irgFw",
+        "createdAt": "2026-06-16T13:47:07.787779",
+        "updatedAt": "2026-06-16T15:45:08.732546",
+        "workspaceId": "wk_nVC6irmP2y",
+        "folderId": "fl_H56h3fkcdF",
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{\n  \"login\": \"customer1\",\n  \"password\": \"12345\",\n  \"name\": \"Test\",\n  \"surname\": \"Customer\",\n  \"email\": \"customer1@test.com\",\n  \"phoneNumber\": \"+421900000001\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "H9ApQPbhTZ"
+          }
+        ],
+        "method": "POST",
+        "name": "register user",
+        "sortPriority": 2000.0,
+        "url": "http://localhost:8080/api/users/register",
+        "urlParameters": [],
+        "settingSendCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingStoreCookies": {
+          "enabled": false,
+          "value": true
+        },
+        "settingValidateCertificates": {
+          "enabled": false,
+          "value": true
+        },
+        "settingFollowRedirects": {
+          "enabled": false,
+          "value": true
+        },
+        "settingRequestTimeout": {
+          "enabled": false,
+          "value": 0
+        }
+      }
+    ],
+    "grpcRequests": [],
+    "websocketRequests": []
+  }
+}

@@ -1,0 +1,28 @@
+version: '3.8'
+services:
+  bag-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    ports:
+      - "8082:8082"
+    container_name: bag_service_container
+    depends_on:
+      - db
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/ear2025zs_59
+      - SPRING_DATASOURCE_USERNAME=ear2025zs_59
+      - SPRING_DATASOURCE_PASSWORD=ear2025zs_59pass
+  db:
+    image: postgres:16-alpine
+    container_name: bag_service_db_container
+    environment:
+      - POSTGRES_DB=ear2025zs_59
+      - POSTGRES_USER=ear2025zs_59
+      - POSTGRES_PASSWORD=ear2025zs_59pass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

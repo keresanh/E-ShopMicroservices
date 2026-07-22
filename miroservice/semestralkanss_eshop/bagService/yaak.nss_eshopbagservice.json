@@ -1,0 +1,363 @@
+{
+  "yaakVersion": "2025.9.1",
+  "yaakSchema": 4,
+  "timestamp": "2026-05-26T12:52:29.124038",
+  "resources": {
+    "workspaces": [
+      {
+        "model": "workspace",
+        "id": "wk_A5S5ApQ76s",
+        "createdAt": "2026-05-26T10:20:24.281600",
+        "updatedAt": "2026-05-26T12:51:31.836868",
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "NSS_eshopBagService",
+        "encryptionKeyChallenge": null,
+        "settingValidateCertificates": true,
+        "settingFollowRedirects": true,
+        "settingRequestTimeout": 0
+      }
+    ],
+    "environments": [],
+    "folders": [],
+    "httpRequests": [
+      {
+        "model": "http_request",
+        "id": "rq_8EUPV9zupv",
+        "createdAt": "2026-05-26T12:42:59.438768",
+        "updatedAt": "2026-05-26T12:43:41.244522",
+        "workspaceId": "wk_A5S5ApQ76s",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "2",
+            "id": "YtXN6jmvT9"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "4K6VrHc5hq"
+          }
+        ],
+        "method": "GET",
+        "name": "Ownership",
+        "sortPriority": -1779790830561.0,
+        "url": "http://localhost:8082/bagService/api/v1/orders/1",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_ZTCzxq9V3r",
+        "createdAt": "2026-05-26T12:41:00.956862",
+        "updatedAt": "2026-05-26T12:41:26.162074",
+        "workspaceId": "wk_A5S5ApQ76s",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "rNaHZhG67B"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "6SyJfc6bQA"
+          }
+        ],
+        "method": "GET",
+        "name": "GETPaymentInfo",
+        "sortPriority": -1779790830561.0,
+        "url": "http://localhost:8082/bagService/api/v1/payments/order/1",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_gWbuB4tyr4",
+        "createdAt": "2026-05-26T12:34:15.288516",
+        "updatedAt": "2026-05-26T12:34:46.453962",
+        "workspaceId": "wk_A5S5ApQ76s",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "kKCHP7vyQq"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "VyGzrMcBuu"
+          }
+        ],
+        "method": "PUT",
+        "name": "ChangeAmountBag",
+        "sortPriority": -1779790830561.0,
+        "url": "http://localhost:8082/bagService/api/v1/bag/items/101",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "amount",
+            "value": "5",
+            "id": "hgieC6dnsX"
+          }
+        ]
+      },
+      {
+        "model": "http_request",
+        "id": "rq_Wjf9MeAQyZ",
+        "createdAt": "2026-05-26T12:17:17.490690",
+        "updatedAt": "2026-05-26T12:40:47.558121",
+        "workspaceId": "wk_A5S5ApQ76s",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{\n  \"orderId\": 2,\n  \"paymentMethod\": \"CARD\"\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "6ce85yrxfV"
+          },
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "Vbhb8RUDEK"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "XyuAg6kqEB"
+          }
+        ],
+        "method": "POST",
+        "name": "Payment",
+        "sortPriority": -1779790830561.0,
+        "url": "http://localhost:8082/bagService/api/v1/payments",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_FjSCULpmrA",
+        "createdAt": "2026-05-26T12:13:27.673738",
+        "updatedAt": "2026-05-26T12:40:05.069022",
+        "workspaceId": "wk_A5S5ApQ76s",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "C4RiymykBP"
+          },
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "DtFyDr2vmp"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "pd04siIiB2"
+          }
+        ],
+        "method": "POST",
+        "name": "ConfirmOrder",
+        "sortPriority": -1779790830561.0,
+        "url": "http://localhost:8082/bagService/api/v1/orders/2/confirmation",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_rTfKgPN8vK",
+        "createdAt": "2026-05-26T12:12:20.806915",
+        "updatedAt": "2026-05-26T12:37:53.475973",
+        "workspaceId": "wk_A5S5ApQ76s",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "TYT7jTdSPw"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "5E5nAScEd7"
+          }
+        ],
+        "method": "POST",
+        "name": "CreateOrder",
+        "sortPriority": -1779790830561.0,
+        "url": "http://localhost:8082/bagService/api/v1/orders",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_NoMMNfzvhV",
+        "createdAt": "2026-05-26T12:09:03.406779",
+        "updatedAt": "2026-05-26T12:41:48.842409",
+        "workspaceId": "wk_A5S5ApQ76s",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "k0M44dUQjN"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "7nawwxeIcV"
+          }
+        ],
+        "method": "GET",
+        "name": "LookInBag",
+        "sortPriority": -1779790830561.0,
+        "url": "http://localhost:8082/bagService/api/v1/bag",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_yaZpZPUZoB",
+        "createdAt": "2026-05-26T11:51:28.902620",
+        "updatedAt": "2026-05-26T12:42:35.207166",
+        "workspaceId": "wk_A5S5ApQ76s",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": ""
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "84HxN7ckJm"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "gRfv337mTW"
+          }
+        ],
+        "method": "GET",
+        "name": "HistoryOrder",
+        "sortPriority": -1779790830561.0,
+        "url": "http://localhost:8082/bagService/api/v1/orders",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "3JQve6afgA"
+          }
+        ]
+      },
+      {
+        "model": "http_request",
+        "id": "rq_KdBZr3gfZ7",
+        "createdAt": "2026-05-26T10:20:30.562353",
+        "updatedAt": "2026-05-26T12:37:57.407940",
+        "workspaceId": "wk_A5S5ApQ76s",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "X-Customer-Id",
+            "value": "1",
+            "id": "jRfaKnFTsS"
+          },
+          {
+            "enabled": true,
+            "name": "",
+            "value": "",
+            "id": "KpFqkDNPim"
+          }
+        ],
+        "method": "POST",
+        "name": "Add_product_InBag",
+        "sortPriority": -1779790830561.0,
+        "url": "http://localhost:8082/bagService/api/v1/bag/items",
+        "urlParameters": [
+          {
+            "enabled": true,
+            "name": "productId",
+            "value": "101",
+            "id": "Dkb49UpJbc"
+          },
+          {
+            "enabled": true,
+            "name": "amount",
+            "value": "2",
+            "id": "N9XkEyiAv7"
+          }
+        ]
+      }
+    ],
+    "grpcRequests": [],
+    "websocketRequests": []
+  }
+}
